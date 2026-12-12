@@ -114,6 +114,14 @@ $env:REDES = ''
 $d = Nuevo-Caso $true; Imitar $null; Correr $d '2026-12-20 15:00'
 Comprueba 'sale Instagram, no toca X y no da errores' ((Cuantas '*media_publish*') -eq 3 -and (Cuantas '*api.x.com*') -eq 0 -and -not (Estado $d).'t/xp' -and $codigo -eq 0)
 
+Write-Host '12. Prueba de claves'
+$env:REDES = 'instagram,x'
+$d = Nuevo-Caso $true; Imitar $null; & $publicar -Raiz $d -Probar | Out-Null; $codigo = $LASTEXITCODE
+Comprueba 'entra en X y en Instagram sin publicar ni apuntar nada' ((Cuantas '*oauth2/token') -eq 1 -and (Cuantas '*assigned_instagram_accounts*') -eq 1 -and $global:llamadas.Count -eq 2 -and -not (Test-Path (Join-Path $d 'estado.json')) -and $codigo -eq 0)
+Comprueba 'guarda el permiso nuevo de X' ($global:secretos['X_REFRESH_TOKEN'] -eq 'permiso-nuevo')
+Imitar 'Post */oauth2/token'; & $publicar -Raiz $d -Probar | Out-Null
+Comprueba 'si X rechaza las claves, avisa' ($LASTEXITCODE -eq 1 -and -not $global:secretos['X_REFRESH_TOKEN'])
+
 $global:Simulacro = $null
 if($fallos){ Write-Host "$fallos comprobacion/es MAL"; exit 1 }
 Write-Host 'Todas las pruebas bien'

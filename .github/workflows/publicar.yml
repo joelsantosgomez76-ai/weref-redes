@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
+    inputs:
+      probar:
+        description: 'Solo probar las claves (no publica nada)'
+        type: boolean
+        default: false
 
 # Nunca dos publicadores a la vez
 concurrency:
@@ -29,7 +34,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
           ACTIVO: ${{ vars.ACTIVO }}
           REDES: ${{ vars.REDES }}
+          PROBAR: ${{ inputs.probar }}
         run: |
           # Interruptor general: solo publica si la variable ACTIVO vale "si"
-          if ($env:ACTIVO -eq 'si') { ./publicar.ps1 -Publicar } else { ./publicar.ps1 }
+          if ($env:PROBAR -eq 'true') { ./publicar.ps1 -Probar }
+          elseif ($env:ACTIVO -eq 'si') { ./publicar.ps1 -Publicar }
+          else { ./publicar.ps1 }
           exit $LASTEXITCODE

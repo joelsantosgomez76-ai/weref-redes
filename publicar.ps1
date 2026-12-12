@@ -2,6 +2,7 @@
 # Sin -Publicar es un ensayo: no llama a ninguna red ni cambia nada.
 param(
   [switch]$Publicar,
+  [switch]$Probar,                      # solo comprueba las claves: no publica nada
   [string]$Ahora,                       # solo para pruebas: 'yyyy-MM-dd HH:mm' hora de Madrid
   [string]$Raiz = $PSScriptRoot,
   [int]$HorasMargen = 6                 # pasado este retraso, ya no se publica
@@ -163,6 +164,20 @@ function X-Enviar($p, $ids){
   $r = Llamar 'Post' "$X/tweets" (X-Cabeceras) @{ text = $p.texto; media = @{ media_ids = @($ids) } }
   if(-not $r.data.id){ throw 'X no ha confirmado la publicacion' }
   return "$($r.data.id)"
+}
+
+# --- prueba de conexion: entra en cada red que tenga claves y no publica nada ---
+if($Probar){
+  Write-Host 'PRUEBA DE CONEXION: no se publica nada'
+  if($env:X_CLIENT_ID){
+    try { [void](X-Cabeceras); Write-Host 'X: permiso correcto' } catch { Problema "X: $($_.Exception.Message)" }
+  } else { Write-Host 'X: sin claves todavia' }
+  if($env:IG_TOKEN){
+    try { [void](Ig-Id); Write-Host "Instagram: permiso correcto para @$CUENTA_IG" } catch { Problema "Instagram: $($_.Exception.Message)" }
+  } else { Write-Host 'Instagram: sin clave todavia' }
+  Write-Host "Prueba terminada: $($problemas.Count) problema/s"
+  if($problemas.Count){ exit 1 }
+  exit 0
 }
 
 # --- recorrido del calendario ---

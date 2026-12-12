@@ -5,7 +5,8 @@ $ErrorActionPreference = 'Stop'
 $vuelta = 'http://127.0.0.1:8723/callback'
 $permisos = 'tweet.read tweet.write users.read media offline.access'
 
-$id = (Read-Host 'Pega el Client ID de X').Trim()
+$oculto = Read-Host 'Pega el Client ID de X' -AsSecureString
+$id = (New-Object Net.NetworkCredential('', $oculto)).Password.Trim()
 $seguro = Read-Host 'Pega el Client Secret de X' -AsSecureString
 $secreto = (New-Object Net.NetworkCredential('', $seguro)).Password.Trim()
 
