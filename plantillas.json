@@ -1,0 +1,4 @@
+{
+  "x_pregunta": "{pregunta}\n\n¿Qué pitas? A las {hora} publicamos la respuesta.",
+  "x_respuesta": "La respuesta 👇\n\n{pregunta}"
+}

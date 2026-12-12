@@ -1,0 +1,159 @@
+{
+    "tandas":  {
+                   "presentacion":  {
+                                        "aprobada":  false
+                                    }
+               },
+    "publicaciones":  [
+                          {
+                              "id":  "presentacion/dia1-ig",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-16 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/1-presentacion-1-post.jpg",
+                                               "media/presentacion/1-presentacion-2-post.jpg",
+                                               "media/presentacion/1-presentacion-3-post.jpg",
+                                               "media/presentacion/1-presentacion-4-post.jpg"
+                                           ],
+                              "texto":  "¡Hola! Somos WEREF 👋\n\nUna app gratuita para preparar el examen de árbitro de fútbol y repasar las Reglas de Juego. Desliza y conócenos.\n\n¿Pitas o quieres pitar? Cuéntanos en comentarios de dónde eres.\n\nwe-ref.com (enlace en la bio)\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "presentacion/dia1-historia1",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-16 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/1-presentacion-1-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "presentacion/dia1-historia2",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-16 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/1-presentacion-2-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "presentacion/dia1-historia1"
+                          },
+                          {
+                              "id":  "presentacion/dia1-historia3",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-16 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/1-presentacion-3-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "presentacion/dia1-historia2"
+                          },
+                          {
+                              "id":  "presentacion/dia1-historia4",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-16 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/1-presentacion-4-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "presentacion/dia1-historia3"
+                          },
+                          {
+                              "id":  "presentacion/dia1-x",
+                              "tanda":  "presentacion",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-16 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/1-presentacion-1-post.jpg",
+                                               "media/presentacion/1-presentacion-2-post.jpg",
+                                               "media/presentacion/1-presentacion-3-post.jpg",
+                                               "media/presentacion/1-presentacion-4-post.jpg"
+                                           ],
+                              "texto":  "¡Hola! Somos WEREF 👋\n\nLa app gratuita para preparar el examen de árbitro de fútbol y repasar las 17 Reglas de Juego.\n\n¿Pitas o quieres pitar? Cuéntanos de dónde eres.\n\nhttps://we-ref.com",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "presentacion/dia2-ig",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-17 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/2-guias-post.jpg"
+                                           ],
+                              "texto":  "Las 17 Reglas de Juego, explicadas una a una, con los errores más frecuentes del examen y preguntas para practicar.\n\n¿Cuál te cuesta más? Dínoslo en comentarios.\n\nwe-ref.com (enlace en la bio)\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "presentacion/dia2-historia1",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-17 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/2-guias-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "presentacion/dia2-x",
+                              "tanda":  "presentacion",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-17 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/2-guias-post.jpg"
+                                           ],
+                              "texto":  "Las 17 Reglas de Juego explicadas una a una, con los errores más frecuentes del examen y preguntas para practicar. Gratis.\n\n¿Cuál te cuesta más?\n\nhttps://we-ref.com/reglas-de-juego/",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "presentacion/dia3-ig",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-18 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/3-que-veras-post.jpg"
+                                           ],
+                              "texto":  "A partir de mañana, dos jugadas al día: a las 10:00 y a las 19:00.\n\nPiensa qué pitas, desliza y comprueba. \n\n¿Te apuntas?\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "presentacion/dia3-historia1",
+                              "tanda":  "presentacion",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-18 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/3-que-veras-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "presentacion/dia3-x",
+                              "tanda":  "presentacion",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-18 10:00",
+                              "imagenes":  [
+                                               "media/presentacion/3-que-veras-x.jpg"
+                                           ],
+                              "texto":  "A partir de mañana, dos jugadas al día: a las 10:00 y a las 19:00.\n\nPiensa qué pitas antes de mirar la respuesta.\n\n¿Te apuntas?",
+                              "depende_de":  null
+                          }
+                      ]
+}

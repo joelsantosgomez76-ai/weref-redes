@@ -1,0 +1,34 @@
+name: publicar
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+# Nunca dos publicadores a la vez
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar lo que toque
+        shell: pwsh
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          ACTIVO: ${{ vars.ACTIVO }}
+        run: |
+          # Interruptor general: solo publica si la variable ACTIVO vale "si"
+          if ($env:ACTIVO -eq 'si') { ./publicar.ps1 -Publicar } else { ./publicar.ps1 }
+          exit $LASTEXITCODE
