@@ -172,6 +172,9 @@ $base = $env:IMAGES_BASE
 if(-not $base){ $base = "https://raw.githubusercontent.com/$($env:GITHUB_REPOSITORY)/$($env:GITHUB_SHA)/" }
 $ensayados = @{}
 $hechas = 0
+# Redes encendidas. Sin la variable REDES solo Instagram (X es de pago); para las dos: "instagram,x"
+$redes = @(("$($env:REDES)" -split ',') | ForEach-Object { $_.Trim().ToLower() } | Where-Object { $_ })
+if(-not $redes.Count){ $redes = @('instagram') }
 
 Write-Host ("Hora de Madrid: {0}. {1}" -f $hoy.ToString('yyyy-MM-dd HH:mm', $inv), $(if($Publicar){'PUBLICANDO'}else{'ENSAYO: no se publica nada'}))
 
@@ -185,6 +188,7 @@ foreach($p in @($cal.publicaciones)){
     }
     continue
   }
+  if($redes -notcontains $p.red){ continue }
   $aprobada = [bool]$cal.tandas.($p.tanda).aprobada
   $hora = [datetime]::ParseExact($p.hora, 'yyyy-MM-dd HH:mm', $inv)
   if($hora -gt $hoy){ continue }

@@ -7,6 +7,7 @@ function Comprueba($que, $condicion){ if($condicion){ Write-Host "  bien: $que" 
 
 $env:IG_TOKEN = 'falso'; $env:X_CLIENT_ID = 'falso'; $env:X_CLIENT_SECRET = 'falso'; $env:X_REFRESH_TOKEN = 'falso'
 $env:IMAGES_BASE = 'https://ejemplo.invalid/'
+$env:REDES = 'instagram,x'
 
 function Nuevo-Caso($aprobada){
   $d = Join-Path $env:TEMP ('weref-prueba-' + [guid]::NewGuid().ToString('N'))
@@ -107,6 +108,11 @@ Comprueba 'lo deja como dudoso, sin reenviar' ((Estado $d).'t/ig'.estado -eq 'du
 Write-Host '10. El permiso es de otra cuenta de Instagram'
 $d = Nuevo-Caso $true; Imitar $null; $global:cuentaIg = 'otra_cuenta'; Correr $d '2026-12-20 10:05'
 Comprueba 'no publica nada en Instagram y avisa' ((Cuantas '*media_publish*') -eq 0 -and (Cuantas '*/media') -eq 0 -and $codigo -eq 1)
+
+Write-Host '11. Solo Instagram (X apagado)'
+$env:REDES = ''
+$d = Nuevo-Caso $true; Imitar $null; Correr $d '2026-12-20 15:00'
+Comprueba 'sale Instagram, no toca X y no da errores' ((Cuantas '*media_publish*') -eq 3 -and (Cuantas '*api.x.com*') -eq 0 -and -not (Estado $d).'t/xp' -and $codigo -eq 0)
 
 $global:Simulacro = $null
 if($fallos){ Write-Host "$fallos comprobacion/es MAL"; exit 1 }

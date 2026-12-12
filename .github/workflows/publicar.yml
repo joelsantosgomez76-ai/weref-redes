@@ -28,6 +28,7 @@ jobs:
           X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
           ACTIVO: ${{ vars.ACTIVO }}
+          REDES: ${{ vars.REDES }}
         run: |
           # Interruptor general: solo publica si la variable ACTIVO vale "si"
           if ($env:ACTIVO -eq 'si') { ./publicar.ps1 -Publicar } else { ./publicar.ps1 }

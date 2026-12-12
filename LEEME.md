@@ -2,6 +2,10 @@
 
 Cada 15 minutos GitHub ejecuta `publicar.ps1`, que publica lo que toque de `calendario.json`.
 
+## Ahora: solo Instagram
+
+X queda apagado (su acceso es de pago). Solo hace falta el secreto `IG_TOKEN`; los pasos 3 y los secretos de X y `GH_PAT` no son necesarios todavía. Para encenderlo: completar esos pasos, crear la variable `REDES` = `instagram,x` y preparar de nuevo las tandas con fechas futuras.
+
 ## Seguros
 
 - Cada tanda lleva `aprobada`. Sin un «sí» a esa tanda con esas fechas, no sale.
