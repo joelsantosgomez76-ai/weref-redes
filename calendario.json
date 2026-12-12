@@ -1,8 +1,11 @@
 {
     "tandas":  {
                    "presentacion":  {
-                                        "aprobada":  false
-                                    }
+                                        "aprobada":  true
+                                    },
+                   "semana-01":  {
+                                     "aprobada":  true
+                                 }
                },
     "publicaciones":  [
                           {
@@ -154,6 +157,860 @@
                                            ],
                               "texto":  "A partir de mañana, dos jugadas al día: a las 10:00 y a las 19:00.\n\nPiensa qué pitas antes de mirar la respuesta.\n\n¿Te apuntas?",
                               "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia1-manana-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-19 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-manana-1-pregunta-post.jpg",
+                                               "media/semana-01/dia1-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "¿Se puede marcar un gol directamente de un saque de banda?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia1-manana-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-19 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-manana-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia1-manana-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-19 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-manana-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia1-manana-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia1-manana-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-19 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-manana-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "¿Se puede marcar un gol directamente de un saque de banda?\n\n¿Qué pitas? A las 14:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia1-manana-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-19 14:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\n¿Se puede marcar un gol directamente de un saque de banda?",
+                              "depende_de":  "semana-01/dia1-manana-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia1-tarde-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-19 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-tarde-1-pregunta-post.jpg",
+                                               "media/semana-01/dia1-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "Los dos equipos quieren un descanso de 20 minutos. ¿Lo concede el árbitro?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia1-tarde-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-19 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-tarde-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia1-tarde-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-19 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-tarde-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia1-tarde-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia1-tarde-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-19 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-tarde-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "Los dos equipos quieren un descanso de 20 minutos. ¿Lo concede el árbitro?\n\n¿Qué pitas? A las 21:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia1-tarde-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-19 21:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia1-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\nLos dos equipos quieren un descanso de 20 minutos. ¿Lo concede el árbitro?",
+                              "depende_de":  "semana-01/dia1-tarde-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia2-manana-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-20 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-manana-1-pregunta-post.jpg",
+                                               "media/semana-01/dia2-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "¿Es legal conseguir un gol descalzo?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia2-manana-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-20 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-manana-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia2-manana-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-20 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-manana-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia2-manana-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia2-manana-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-20 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-manana-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "¿Es legal conseguir un gol descalzo?\n\n¿Qué pitas? A las 14:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia2-manana-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-20 14:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\n¿Es legal conseguir un gol descalzo?",
+                              "depende_de":  "semana-01/dia2-manana-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia2-tarde-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-20 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-tarde-1-pregunta-post.jpg",
+                                               "media/semana-01/dia2-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "El cuarto árbitro muestra 4 minutos de añadido. ¿Qué significa?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia2-tarde-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-20 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-tarde-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia2-tarde-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-20 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-tarde-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia2-tarde-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia2-tarde-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-20 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-tarde-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "El cuarto árbitro muestra 4 minutos de añadido. ¿Qué significa?\n\n¿Qué pitas? A las 21:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia2-tarde-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-20 21:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia2-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\nEl cuarto árbitro muestra 4 minutos de añadido. ¿Qué significa?",
+                              "depende_de":  "semana-01/dia2-tarde-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia3-manana-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-21 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-manana-1-pregunta-post.jpg",
+                                               "media/semana-01/dia3-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "¿Se puede marcar un gol directamente de un saque de meta?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia3-manana-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-21 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-manana-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia3-manana-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-21 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-manana-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia3-manana-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia3-manana-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-21 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-manana-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "¿Se puede marcar un gol directamente de un saque de meta?\n\n¿Qué pitas? A las 14:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia3-manana-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-21 14:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\n¿Se puede marcar un gol directamente de un saque de meta?",
+                              "depende_de":  "semana-01/dia3-manana-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia3-tarde-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-21 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-tarde-1-pregunta-post.jpg",
+                                               "media/semana-01/dia3-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "Saque inicial: el viento mete el balón en la propia portería sin que nadie lo toque. ¿Qué pitas?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia3-tarde-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-21 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-tarde-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia3-tarde-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-21 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-tarde-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia3-tarde-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia3-tarde-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-21 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-tarde-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "Saque inicial: el viento mete el balón en la propia portería sin que nadie lo toque. ¿Qué pitas?\n\n¿Qué pitas? A las 21:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia3-tarde-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-21 21:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia3-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\nSaque inicial: el viento mete el balón en la propia portería sin que nadie lo toque. ¿Qué pitas?",
+                              "depende_de":  "semana-01/dia3-tarde-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia4-manana-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-22 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-manana-1-pregunta-post.jpg",
+                                               "media/semana-01/dia4-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "¿Puede el árbitro sacar tarjeta a un jugador en el vestuario?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia4-manana-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-22 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-manana-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia4-manana-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-22 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-manana-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia4-manana-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia4-manana-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-22 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-manana-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "¿Puede el árbitro sacar tarjeta a un jugador en el vestuario?\n\n¿Qué pitas? A las 14:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia4-manana-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-22 14:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\n¿Puede el árbitro sacar tarjeta a un jugador en el vestuario?",
+                              "depende_de":  "semana-01/dia4-manana-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia4-tarde-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-22 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-tarde-1-pregunta-post.jpg",
+                                               "media/semana-01/dia4-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "El balón rebota en el árbitro y entra directamente en la portería. ¿Vale el gol?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia4-tarde-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-22 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-tarde-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia4-tarde-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-22 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-tarde-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia4-tarde-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia4-tarde-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-22 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-tarde-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "El balón rebota en el árbitro y entra directamente en la portería. ¿Vale el gol?\n\n¿Qué pitas? A las 21:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia4-tarde-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-22 21:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia4-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\nEl balón rebota en el árbitro y entra directamente en la portería. ¿Vale el gol?",
+                              "depende_de":  "semana-01/dia4-tarde-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia5-manana-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-23 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-manana-1-pregunta-post.jpg",
+                                               "media/semana-01/dia5-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "¿Qué distancia hay entre el punto penal y la línea del área más cercana?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia5-manana-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-23 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-manana-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia5-manana-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-23 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-manana-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia5-manana-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia5-manana-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-23 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-manana-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "¿Qué distancia hay entre el punto penal y la línea del área más cercana?\n\n¿Qué pitas? A las 14:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia5-manana-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-23 14:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\n¿Qué distancia hay entre el punto penal y la línea del área más cercana?",
+                              "depende_de":  "semana-01/dia5-manana-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia5-tarde-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-23 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-tarde-1-pregunta-post.jpg",
+                                               "media/semana-01/dia5-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "En un córner, toca de tacón hacia atrás y el balón no sale del cuadrante. ¿Qué pitas?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia5-tarde-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-23 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-tarde-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia5-tarde-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-23 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-tarde-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia5-tarde-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia5-tarde-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-23 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-tarde-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "En un córner, toca de tacón hacia atrás y el balón no sale del cuadrante. ¿Qué pitas?\n\n¿Qué pitas? A las 21:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia5-tarde-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-23 21:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia5-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\nEn un córner, toca de tacón hacia atrás y el balón no sale del cuadrante. ¿Qué pitas?",
+                              "depende_de":  "semana-01/dia5-tarde-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia6-manana-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-24 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-manana-1-pregunta-post.jpg",
+                                               "media/semana-01/dia6-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "En una tanda de penales, ¿se puede amonestar o expulsar a un jugador?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia6-manana-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-24 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-manana-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia6-manana-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-24 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-manana-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia6-manana-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia6-manana-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-24 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-manana-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "En una tanda de penales, ¿se puede amonestar o expulsar a un jugador?\n\n¿Qué pitas? A las 14:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia6-manana-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-24 14:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\nEn una tanda de penales, ¿se puede amonestar o expulsar a un jugador?",
+                              "depende_de":  "semana-01/dia6-manana-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia6-tarde-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-24 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-tarde-1-pregunta-post.jpg",
+                                               "media/semana-01/dia6-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "¿Se puede lanzar un tiro libre hacia atrás?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia6-tarde-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-24 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-tarde-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia6-tarde-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-24 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-tarde-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia6-tarde-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia6-tarde-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-24 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-tarde-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "¿Se puede lanzar un tiro libre hacia atrás?\n\n¿Qué pitas? A las 21:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia6-tarde-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-24 21:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia6-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\n¿Se puede lanzar un tiro libre hacia atrás?",
+                              "depende_de":  "semana-01/dia6-tarde-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia7-manana-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-25 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-manana-1-pregunta-post.jpg",
+                                               "media/semana-01/dia7-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "¿Puede el portero ejecutar un saque de banda, un córner o un penalti?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia7-manana-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-25 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-manana-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia7-manana-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-25 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-manana-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia7-manana-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia7-manana-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-25 10:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-manana-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "¿Puede el portero ejecutar un saque de banda, un córner o un penalti?\n\n¿Qué pitas? A las 14:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia7-manana-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-25 14:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-manana-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\n¿Puede el portero ejecutar un saque de banda, un córner o un penalti?",
+                              "depende_de":  "semana-01/dia7-manana-x-pregunta"
+                          },
+                          {
+                              "id":  "semana-01/dia7-tarde-ig",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "publicacion",
+                              "hora":  "2026-12-25 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-tarde-1-pregunta-post.jpg",
+                                               "media/semana-01/dia7-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "¿Cuántas prendas forman el equipamiento obligatorio de un jugador?\n\nPiensa tu respuesta y desliza para comprobarla. ¿Has acertado? Cuéntalo en comentarios.\n\nPractica más en we-ref.com (enlace en la bio).\n\n#arbitros #arbitrodefutbol #reglasdejuego #futbol #weref",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia7-tarde-historia1",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-25 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-tarde-1-pregunta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia7-tarde-historia2",
+                              "tanda":  "semana-01",
+                              "red":  "instagram",
+                              "tipo":  "historia",
+                              "hora":  "2026-12-25 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-tarde-2-respuesta-historia.jpg"
+                                           ],
+                              "texto":  "",
+                              "depende_de":  "semana-01/dia7-tarde-historia1"
+                          },
+                          {
+                              "id":  "semana-01/dia7-tarde-x-pregunta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-25 19:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-tarde-1-pregunta-x.jpg"
+                                           ],
+                              "texto":  "¿Cuántas prendas forman el equipamiento obligatorio de un jugador?\n\n¿Qué pitas? A las 21:00 publicamos la respuesta.",
+                              "depende_de":  null
+                          },
+                          {
+                              "id":  "semana-01/dia7-tarde-x-respuesta",
+                              "tanda":  "semana-01",
+                              "red":  "x",
+                              "tipo":  "post",
+                              "hora":  "2026-12-25 21:00",
+                              "imagenes":  [
+                                               "media/semana-01/dia7-tarde-2-respuesta-post.jpg"
+                                           ],
+                              "texto":  "La respuesta 👇\n\n¿Cuántas prendas forman el equipamiento obligatorio de un jugador?",
+                              "depende_de":  "semana-01/dia7-tarde-x-pregunta"
                           }
                       ]
 }
