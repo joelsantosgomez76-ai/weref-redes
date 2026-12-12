@@ -65,7 +65,10 @@ if($Tanda -eq 'presentacion'){
     $d = [int][math]::Floor($i / 2)
     if($i % 2 -eq 0){ $t = 'manana'; $hora = '10:00'; $horaR = '14:00' } else { $t = 'tarde'; $hora = '19:00'; $horaR = '21:00' }
     $n = "dia$($d + 1)-$t"; $cuando = Cuando $d $hora
-    Poner "$n-ig" 'instagram' 'publicacion' $cuando @((Jpg "$n-1-pregunta-post"), (Jpg "$n-2-respuesta-post")) $textos[$i] $null
+    # Con explicacion tecnica (generar-tecnica.ps1) el carrusel son 3 laminas; X e historias no cambian
+    $carrusel = @("$n-1-pregunta-post", "$n-2-respuesta-post")
+    if(Test-Path (Join-Path $origen "$n-3-explicacion-post.png")){ $carrusel = @("$n-1-pregunta-post", "$n-2-solucion-post", "$n-3-explicacion-post") }
+    Poner "$n-ig" 'instagram' 'publicacion' $cuando @($carrusel | ForEach-Object { Jpg $_ }) $textos[$i] $null
     Poner "$n-historia1" 'instagram' 'historia' $cuando @(Jpg "$n-1-pregunta-historia") '' $null
     Poner "$n-historia2" 'instagram' 'historia' $cuando @(Jpg "$n-2-respuesta-historia") '' "$n-historia1"
     Poner "$n-x-pregunta" 'x' 'post' $cuando @(Jpg "$n-1-pregunta-x") $plantillas.x_pregunta.Replace('{pregunta}', $p.q).Replace('{hora}', $horaR) $null
